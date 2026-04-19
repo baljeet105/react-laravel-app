@@ -22,3 +22,14 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+
+# react
+react-app/node_modules
+react-app/node_modules
+react-app/.env
+/.pnp
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
